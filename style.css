@@ -119,7 +119,7 @@ button {
     background-repeat: no-repeat;
     background-position: 550px -230px;
     background-size:90% auto;
-    overflow: visible;
+     overflow-x: clip;
 }
 .hero .container {
     display: flex;
