@@ -291,7 +291,39 @@ button {
 .footer-cta p {
     font-size: 13px;
 }
+/* Tablet responsiveness */
+@media (min-width: 769px) and (max-width: 1050px) {
 
+    .container {
+        width: 90%;
+    }
+
+    .hero-content {
+        max-width: 380px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-image {
+        width: 580px;
+        right: -180px;
+    }
+
+    .features-grid,
+    .articles-grid {
+        gap: 20px;
+    }
+
+    .article-content {
+        padding: 18px;
+    }
+
+    .footer-nav {
+        gap: 40px;
+    }
+}
 @media (max-width: 768px) {
     .container {
         width: 90%;
